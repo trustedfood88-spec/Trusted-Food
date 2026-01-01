@@ -1,0 +1,7 @@
+{
+  "name": "UrduVoice Studio",
+  "description": "A professional AI-powered voiceover application that analyzes your voice samples and generates high-quality Urdu voiceovers using Gemini's advanced TTS technology.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
